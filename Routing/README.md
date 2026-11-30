@@ -8,6 +8,7 @@ I worked through routing and switching labs and recorded device configuration ex
 
 ## Lab materials
 
+- [Networking Project Vault Study Guide.md](<Networking%20Project%20Vault%20Study%20Guide.md>) — ten hands-on networking projects covering switching, VLANs, DHCP/DNS, routing, BGP, NAT, VPN, reverse proxy, and monitoring.
 - [ICTCS 1200 Static IPv6 Routing.md](<ICTCS%201200%20Static%20IPv6%20Routing.md>) — static IPv6 route and interface configuration notes.
 - [ICTCS 1310 OSPFv3 in IPv6 Networks.pdf](<ICTCS%201310%20OSPFv3%20in%20IPv6%20Networks.pdf>) — OSPFv3 configuration for IPv4 and IPv6 address families.
 - [ICTCS 1320 Optimizing OSPFv2.pdf](<ICTCS%201320%20Optimizing%20OSPFv2.pdf>) — OSPFv2 optimization and interface configuration examples.
