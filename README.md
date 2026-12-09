@@ -19,7 +19,6 @@ The work here is academic and lab-based; it is intended to show practical learni
 | [Active Directory configuration](<Active%20directory%20konfigurointi/README.md>) | Windows domain planning and configuration, plus research into Active Directory hardening. |
 | [CCNA](<CCNA/README.md>) | CCNA3 switching and routing labs, network configuration, and Packet Tracer practice. |
 | [Firewalls](<Palomuurit/README.md>) | Firewall policy design and exercises with stateful/stateless filtering, NGFW, TLS inspection, and WAF. |
-| [Obsidian learning notes](<Obsidian/README.md>) | A curated, text-focused selection of network coursework notes, with an orientation page and sanitized lab examples. |
 | [Penetration testing](<Penetraatiotestaus/README.md>) | Controlled lab reports, security analysis, and Active Directory attack-and-defense coursework. |
 | [Routing](<Routing/README.md>) | Routing protocol and data-center networking labs, including related security topics. |
 | [Software-defined radio](<SDR/README.md>) | SDR research and an AIS-based vessel-location project. |
@@ -37,4 +36,4 @@ Two additional reports are stored at the repository root:
 
 ## Note for reviewers
 
-The [Obsidian collection](<Obsidian/README.md>) is a curated text-only export; local vault settings, screenshots, course attachments, and notes with sensitive lab details are not included. Other repository materials may still contain environment-specific details, so review individual files before sharing or reusing them outside their original context.
+The repository contains coursework and lab materials that may include environment-specific details. Please review individual files before sharing or reusing them outside their original context.
