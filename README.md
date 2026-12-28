@@ -11,6 +11,7 @@ The work here is academic and lab-based; it is intended to show practical learni
 - **Security testing and analysis:** completed controlled coursework exercises in penetration testing, malware analysis, and network security.
 - **Systems and tools:** documented virtualization environments, an SDR/AIS project, and a scripting project.
 - **Technical communication:** produced reports, presentations, topology references, configuration examples, and lab documentation.
+- **Advanced risk and compliance analysis:** documented risk management, ISO 27001 control evaluation, and STRIDE/DREAD threat modeling for smart-city, IoT, banking, and enterprise environments.
 
 ## Project areas
 
@@ -24,6 +25,7 @@ The work here is academic and lab-based; it is intended to show practical learni
 | [Software-defined radio](<SDR/README.md>) | SDR research and an AIS-based vessel-location project. |
 | [Scripting](<Skriptaus/README.md>) | A scripting-course project documented as a stock-price tool. |
 | [Virtualization](<Virtualisointi/README.md>) | A course project building and documenting a virtualized environment. |
+| [Advanced cybersecurity](<Kehittynyt%20kyberturvallisuus/README.md>) | Risk management, ISO 27001 Annex A evaluation, and STRIDE/DREAD threat modeling assignments. |
 
 Each project-area README explains my work and links to the source reports, notes, and lab files.
 
