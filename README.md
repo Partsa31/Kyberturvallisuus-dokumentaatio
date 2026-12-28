@@ -20,6 +20,7 @@ The work here is academic and lab-based; it is intended to show practical learni
 | [CCNA](<CCNA/README.md>) | CCNA3 switching and routing labs, network configuration, and Packet Tracer practice. |
 | [Firewalls](<Palomuurit/README.md>) | Firewall policy design and exercises with stateful/stateless filtering, NGFW, TLS inspection, and WAF. |
 | [Penetration testing](<Penetraatiotestaus/README.md>) | Controlled lab reports, security analysis, and Active Directory attack-and-defense coursework. |
+| [Risk management and threat modeling](<Riskienhallinta%20ja%20uhkamallinnus/README.md>) | ISO 31000 risk management, ISO/IEC 27001 control assessment, STRIDE/DREAD threat modeling, attack trees, and continuous risk governance. |
 | [Routing](<Routing/README.md>) | Routing protocol and data-center networking labs, including related security topics. |
 | [Software-defined radio](<SDR/README.md>) | SDR research and an AIS-based vessel-location project. |
 | [Scripting](<Skriptaus/README.md>) | A scripting-course project documented as a stock-price tool. |
